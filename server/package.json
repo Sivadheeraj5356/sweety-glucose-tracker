@@ -8,6 +8,7 @@
     "dev": "node --watch src/index.js",
     "migrate": "node src/migrate.js",
     "seed": "node src/seed.js",
+    "dev:db": "node scripts/dev-db.js",
     "test": "node --test --test-concurrency=1 test/unit.test.js test/api.test.js"
   },
   "dependencies": {
